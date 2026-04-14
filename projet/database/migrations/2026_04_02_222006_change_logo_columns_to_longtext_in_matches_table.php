@@ -1,0 +1,30 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::table('matches', function (Blueprint $table) {
+            $table->longText('home_logo')->nullable()->change();
+            $table->longText('opponent_logo')->nullable()->change();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::table('matches', function (Blueprint $table) {
+            $table->string('home_logo')->nullable()->change();
+            $table->string('opponent_logo')->nullable()->change();
+        });
+    }
+};

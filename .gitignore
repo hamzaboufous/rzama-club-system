@@ -1,0 +1,12 @@
+# Frontend
+football-frontend/node_modules
+football-frontend/dist
+
+# Backend (Laravel)
+projet/vendor
+projet/.env
+
+# General
+.env
+node_modules
+vendor
